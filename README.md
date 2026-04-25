@@ -4,7 +4,7 @@
 * 🎓 **BSc in Electronic Engineering** | 2020-2023 (**110/110 cum laude**)
 * 🔬 **Internship @ imec (Leuven, Belgium)** | July 2025 – November 2025
     * Performed electrical characterization of the **Flex6502**, a flexible microprocessor based on the 6502 architecture.
-* 📚 **MSc in Electronic Devices and Systems** | Started in 2023 (Work in Progress)
+* 🎓 **MSc in Electronic Devices and Systems** | 09/2023-04/2026 (**110/110 cum laude**)
 
 
 ---
