@@ -5,7 +5,12 @@
 
 I'm an Electronic Engineer with a passion for turning digital architectures into real hardware — from RTL and FPGA prototyping to semiconductor characterization and ASIC physical implementation.
 
-I'll be part of **Micron Technology** as a **Digital Implementation / Auto Place & Route Engineer**, focusing on NAND Flash digital implementation.
+
+I'll be joining **Micron Technology** directly as a **Digital Implementation / Auto Place & Route Engineer**, focusing on NAND Flash digital implementation.
+
+This marks a major milestone in my journey, reflecting years of **dedication, perseverance, and passion for electronics** — from my studies at the University of Calabria to my research experience at **imec**.
+
+**A rewarding achievement, and just the beginning of my engineering career.** 🚀
 
 ## 🎓 Education & Experience
 
